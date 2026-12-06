@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+._*
+.env
+runs/
+data/zenodo/
+data/20191008_39_*
+data/usaf1951/
